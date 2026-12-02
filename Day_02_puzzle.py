@@ -2,7 +2,7 @@ from pprint import pprint
 
 def get_Input():
     input = 'test_input.txt'
-    #input = 'Day_X_input.txt'
+    #input = 'Day_02_input.txt'
     with open(input) as puzzle_Input:
         txt = puzzle_Input.readlines()
         raw_Input = []
